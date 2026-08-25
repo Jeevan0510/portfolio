@@ -1,30 +1,55 @@
-# Portfolio
+# 👨‍💻 Jeevan Kanumalaputi — Portfolio
 
-A personal portfolio website showcasing Jeevan Kanumalaputi's projects, skills, and professional profile.
+![Portfolio](https://img.shields.io/badge/Portfolio-Personal%20Website-111827)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Live-success)
 
-## Overview
+A personal portfolio website created to showcase **projects, technical skills, and professional experience** in a clean and accessible web interface.
 
-This repository contains the source for a personal portfolio webpage designed to present projects and technical experience in a clean, accessible format.
+## 🌐 About
 
-## Main File
+This repository contains the source code for my personal portfolio. It serves as a central place to present my work and provide an overview of my technical interests and project experience.
 
-- `index.html` – portfolio webpage.
+## ✨ Highlights
 
-## Technologies
+- Personal introduction and profile
+- Technical skills showcase
+- Project portfolio
+- Professional presentation
+- Responsive web experience
 
-- HTML
-- CSS
-- JavaScript / web technologies used by the portfolio
+## 📁 Repository
 
-## Getting Started
+```text
+portfolio/
+└── index.html    # Main portfolio webpage
+```
+
+## 🛠️ Technologies
+
+- HTML5
+- CSS3
+- JavaScript / browser technologies used by the site
+
+## 🚀 Run Locally
+
+No build system is required for the current static version.
 
 1. Clone the repository.
-2. Open `index.html` in a web browser, or use a local development server.
+2. Open `index.html` in a browser.
+3. For development, optionally use VS Code Live Server or another local HTTP server.
 
-## Purpose
+## 🎯 Purpose
 
-The portfolio is intended to provide a central place to showcase projects, technical skills, and professional information.
+The portfolio is designed to make projects and technical skills easy for recruiters, hiring managers, and collaborators to discover.
 
-## Author
+## 👤 Author
 
-Jeevan Kanumalaputi
+**Jeevan Kanumalaputi**
+
+- GitHub: [@Jeevan0510](https://github.com/Jeevan0510)
+
+## 📌 Featured Projects
+
+Explore the other repositories on my GitHub profile for Java, SQL, Power BI, and Python data-analysis projects.
